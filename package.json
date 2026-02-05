@@ -1,0 +1,45 @@
+{
+  "name": "hw-info",
+  "version": "1.0.0",
+  "description": "MCP server for system information: CPU, memory, disk, processes, and ports",
+  "license": "ISC",
+  "author": "argtobias",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "hw-info": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsc --watch",
+    "prepare": "npm run build"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "claude",
+    "system-info",
+    "process-management",
+    "ai-tools"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/argtobias/hw-info.git"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.25.3",
+    "zod": "^3.23.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.4.0"
+  }
+}
